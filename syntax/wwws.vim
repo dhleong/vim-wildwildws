@@ -4,12 +4,10 @@
 " Latest Revision: 24 April 2018
 
 if exists('b:current_syntax')
-  finish
+	finish
 endif
 
-" just highlight like javascript for now
-runtime! syntax/javascript.vim
+" no syntax is better than a wrong syntax
 
 let b:current_syntax = 'wwws'
-
 
